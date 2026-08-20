@@ -26,8 +26,13 @@ dist
 build
 out
 
-# dotenv environment variables file
-# .env
+# Test coverage
+coverage
+
+# Environment variables (never commit secrets or local overrides)
+.env
+.env.local
+.env.*.local
 
 # IDE settings
 .vscode/
